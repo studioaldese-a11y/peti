@@ -1,0 +1,173 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Kullanıcı adları - herkes okuyabilir, giriş yapmış kullanıcılar oluşturabilir/silebilir
+    match /usernames/{username} {
+      allow read: if true;
+      // Giriş yapmış kullanıcılar kendi kullanıcı adını oluşturabilir
+      allow create: if request.auth != null;
+      // Sadece sahibi silebilir (kullanıcı adı değiştirme için)
+      allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+
+    // Ana kullanıcı tablosu
+    match /users/{uid} {
+      // Herkes profil bilgilerini okuyabilir (public profil sayfası için)
+      allow read: if request.auth != null;
+      // Kendi profilini tam olarak yazabilir
+      allow create, delete: if request.auth != null && request.auth.uid == uid;
+      // Update: kendi profilini veya sadece takipçi sayacını güncelleyebilir
+      // Admin isAdmin field'ını güncelleyebilir (Cloud Functions üzerinden)
+      allow update: if request.auth != null && (
+        request.auth.uid == uid ||
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['followerCount', 'followingCount']) ||
+        (isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['isAdmin']))
+      );
+    }
+
+    // Email doğrulama kodları
+    match /verification_codes/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+    
+    match /users/{uid}/pets/{petId} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+
+      match /activity_logs/{logId} {
+        allow read, write: if request.auth != null && request.auth.uid == uid;
+      }
+    }
+
+    // Kaydedilen gönderiler
+    match /users/{uid}/saved_posts/{postId} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Engellenen kullanıcılar
+    match /users/{uid}/blocked_users/{blockedUid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Virtual Pet Game - Wallet
+    match /users/{uid}/game/wallet {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Virtual Pet Game - Owned Cosmetics
+    match /users/{uid}/game/owned_cosmetics/{cosmeticId} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Virtual Pet Game - Daily Tasks
+    match /users/{uid}/game/daily_tasks/{taskId} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    match /users/{uid}/health_events/{eventId} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Helper function to check admin status via Custom Claims (server-side, tamper-proof)
+    function isAdmin() {
+      return request.auth.token.get('admin', false) == true;
+    }
+
+    // Community / Forum Rules
+    match /forum_channels/{channelId} {
+      allow read: if request.auth != null;
+      // Kanal yönetimi: Giriş yapmış tüm kullanıcılar (Kod üzerinden sync işlemi için)
+      allow write: if request.auth != null;
+      
+      match /posts/{postId} {
+        allow read: if request.auth != null;
+        // Bilgi Köşesi sadece adminler paylaşabilir, diğer kanallar herkes
+        allow create: if request.auth != null && (
+          channelId != 'bilgi_kosesi' || isAdmin()
+        );
+        
+        // Update: Sahibi veya admin her şeyi güncelleyebilir. Diğerleri sadece oy ve sayaçları güncelleyebilir.
+        allow update: if request.auth != null && (
+          resource.data.userId == request.auth.uid || 
+          isAdmin() ||
+          request.resource.data.diff(resource.data).affectedKeys().hasOnly(['upvotes', 'downvotes', 'userVotes', 'commentCount'])
+        );
+        
+        // Delete: Sahibi veya admin silebilir
+        allow delete: if request.auth != null && (
+          resource.data.userId == request.auth.uid || isAdmin()
+        );
+        
+        match /comments/{commentId} {
+          allow read: if request.auth != null;
+          allow create: if request.auth != null;
+          
+          // Update: Sahibi veya admin her şeyi güncelleyebilir. Diğerleri sadece oy alanlarını güncelleyebilir.
+          allow update: if request.auth != null && (
+            resource.data.userId == request.auth.uid || 
+            isAdmin() ||
+            request.resource.data.diff(resource.data).affectedKeys().hasOnly(['upvotes', 'downvotes', 'userVotes'])
+          );
+          
+          // Delete: Yorum sahibi veya admin
+          allow delete: if request.auth != null && (
+            resource.data.userId == request.auth.uid || isAdmin()
+          );
+        }
+      }
+    }
+
+    // Takip sistemi
+    match /follows/{followId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null && request.resource.data.followerId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.followerId == request.auth.uid;
+    }
+
+    // Report (Şikayet) sistemi
+    match /reports/{reportId} {
+      // Admin tüm raporları okuyabilir
+      allow read: if request.auth != null && isAdmin();
+      // Herkes şikayet oluşturabilir
+      allow create: if request.auth != null;
+      // Sadece admin güncelleyebilir/silebilir
+      allow update, delete: if request.auth != null && isAdmin();
+    }
+
+    // Admin eylem logları — sadece admin okuyabilir, yazma Cloud Functions üzerinden
+    match /admin_logs/{logId} {
+      allow read: if request.auth != null && isAdmin();
+      allow write: if false;
+    }
+
+    // Kullanıcı moderasyon kayıtları (ihlal/ceza sistemi)
+    match /user_moderation/{uid} {
+      // Kullanıcı kendi kaydını veya admin herkesin kaydını okuyabilir
+      allow read: if request.auth != null && (
+        request.auth.uid == uid || isAdmin()
+      );
+      // Yazma sadece Cloud Functions (admin SDK) üzerinden — client yazamaz
+      allow write: if false;
+    }
+
+    // Profil fotoğrafı denetim sonuçları
+    match /profile_photo_moderation/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      // Yazma sadece Cloud Functions (admin SDK) üzerinden
+      allow create, update: if false;
+    }
+
+    // CollectionGroup sorguları için — Akış ekranındaki tüm gönderileri okuma
+    match /{path=**}/posts/{postId} {
+      allow read: if request.auth != null;
+    }
+
+    // Kullanıcı bildirimleri (topluluk bildirimleri, fotoğraf denetim sonuçları vb.)
+    match /user_notifications/{uid}/items/{itemId} {
+      allow read, update, delete: if request.auth != null && request.auth.uid == uid;
+      // Giriş yapmış herkes bildirim oluşturabilir (beğeni, yorum, takip bildirimleri)
+      allow create: if request.auth != null;
+    }
+  }
+}

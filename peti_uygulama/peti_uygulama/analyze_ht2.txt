@@ -1,0 +1,27 @@
+Analyzing health_tracker...
+
+warning - presentation\health_dashboard_screen.dart:1006:22 - The value of the field '_primaryOrange' isn't used. Try removing the field, or using it. - unused_field
+   info - presentation\add_health_event_screen.dart:60:17 - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:74:30 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - presentation\health_dashboard_screen.dart:178:35 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:241:70 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:265:50 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:280:57 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:289:61 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - presentation\health_dashboard_screen.dart:289:65 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - presentation\health_dashboard_screen.dart:366:35 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:407:39 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:419:43 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:438:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:500:63 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:554:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:636:43 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:687:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:770:35 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:837:26 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - presentation\health_dashboard_screen.dart:865:28 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - presentation\health_dashboard_screen.dart:904:37 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - presentation\health_dashboard_screen.dart:969:18 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - presentation\health_dashboard_screen.dart:1278:32 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+
+23 issues found.

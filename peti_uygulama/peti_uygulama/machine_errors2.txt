@@ -1,0 +1,317 @@
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|586|47|7|Undefined name 'petList'.
+ERROR|COMPILE_TIME_ERROR|UNDEFINED_IDENTIFIER|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|587|82|7|Undefined name 'petList'.
+WARNING|STATIC_WARNING|UNUSED_IMPORT|C:\\peti_uygulama\\lib\\main.dart|9|8|32|Unused import: 'package:timezone/timezone.dart'.
+WARNING|STATIC_WARNING|UNUSED_FIELD|C:\\peti_uygulama\\lib\\src\\core\\config\\ad_config.dart|7|23|22|The value of the field '_testRewardedAdUnitIOS' isn't used.
+WARNING|STATIC_WARNING|UNUSED_FIELD|C:\\peti_uygulama\\lib\\src\\core\\config\\ad_config.dart|13|23|22|The value of the field '_prodRewardedAdUnitIOS' isn't used.
+WARNING|STATIC_WARNING|OVERRIDE_ON_NON_OVERRIDING_MEMBER|C:\\peti_uygulama\\lib\\src\\features\\auth\\data\\user_repository.dart|26|16|10|The method doesn't override an inherited method.
+WARNING|STATIC_WARNING|UNUSED_LOCAL_VARIABLE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\forgot_password_screen.dart|219|11|11|The value of the local variable 'cardBgColor' isn't used.
+WARNING|STATIC_WARNING|UNUSED_IMPORT|C:\\peti_uygulama\\lib\\src\\features\\community\\data\\firebase_community_repository.dart|5|8|38|Unused import: '../../auth/data/auth_repository.dart'.
+WARNING|STATIC_WARNING|UNUSED_IMPORT|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|10|8|24|Unused import: 'package:intl/intl.dart'.
+WARNING|STATIC_WARNING|UNUSED_IMPORT|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|12|8|33|Unused import: 'widgets/vote_button_widget.dart'.
+WARNING|STATIC_WARNING|UNUSED_FIELD|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\user_profile_screen.dart|28|8|15|The value of the field '_isBlockLoading' isn't used.
+WARNING|STATIC_WARNING|UNUSED_IMPORT|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\widgets\\comment_tree_widget.dart|6|8|25|Unused import: 'vote_button_widget.dart'.
+WARNING|STATIC_WARNING|UNUSED_ELEMENT|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|1057|10|19|The declaration '_buildNextEventCard' isn't referenced.
+WARNING|STATIC_WARNING|UNUSED_FIELD|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|1184|22|14|The value of the field '_primaryOrange' isn't used.
+WARNING|STATIC_WARNING|UNUSED_IMPORT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|8|8|33|Unused import: 'package:flutter/foundation.dart'.
+WARNING|STATIC_WARNING|UNUSED_ELEMENT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|73|18|23|The declaration '_filterHotelsByDistance' isn't referenced.
+WARNING|STATIC_WARNING|UNUSED_IMPORT|C:\\peti_uygulama\\lib\\src\\features\\pet_store\\presentation\\product_detail_screen.dart|5|8|24|Unused import: '../domain/product.dart'.
+WARNING|STATIC_WARNING|UNUSED_IMPORT|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\data\\pet_repository.dart|2|8|42|Unused import: 'package:firebase_auth/firebase_auth.dart'.
+WARNING|STATIC_WARNING|UNUSED_FIELD|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\add_pet_screen.dart|20|22|11|The value of the field 'surfaceDark' isn't used.
+WARNING|STATIC_WARNING|UNUSED_FIELD|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\cosmetics_shop_screen.dart|20|16|17|The value of the field '_selectedCurrency' isn't used.
+WARNING|STATIC_WARNING|UNUSED_IMPORT|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\virtual_pet_dashboard.dart|3|8|34|Unused import: 'package:go_router/go_router.dart'.
+WARNING|STATIC_WARNING|UNUSED_IMPORT|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\virtual_pet_dashboard.dart|4|8|24|Unused import: 'package:intl/intl.dart'.
+WARNING|STATIC_WARNING|UNUSED_IMPORT|C:\\peti_uygulama\\lib\\src\\routing\\app_router.dart|26|8|65|Unused import: '../features/virtual_pet/presentation/virtual_pet_dashboard.dart'.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\main.dart|14|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\main.dart|17|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\main.dart|22|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\main.dart|27|5|5|Don't invoke 'print' in production code.
+INFO|LINT|DANGLING_LIBRARY_DOC_COMMENTS|C:\\peti_uygulama\\lib\\src\\core\\config\\ad_config.dart|1|1|47|Dangling library doc comment.
+INFO|LINT|DANGLING_LIBRARY_DOC_COMMENTS|C:\\peti_uygulama\\lib\\src\\core\\config\\iap_config.dart|1|1|33|Dangling library doc comment.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\admin_dashboard.dart|46|52|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\admin_dashboard.dart|60|47|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\admin_dashboard.dart|222|33|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\admin_dashboard.dart|292|32|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\report_list_screen.dart|90|41|2|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\report_list_screen.dart|181|39|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\report_list_screen.dart|198|49|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\report_list_screen.dart|578|41|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\report_list_screen.dart|726|47|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\report_list_screen.dart|861|49|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\report_list_screen.dart|955|22|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\report_list_screen.dart|957|41|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\report_list_screen.dart|1039|20|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\user_management_screen.dart|148|47|2|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\user_management_screen.dart|230|62|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\user_management_screen.dart|326|58|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\admin\\presentation\\user_management_screen.dart|603|41|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|177|45|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|224|40|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|230|48|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|288|45|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|300|52|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|369|48|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|421|40|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|427|48|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|436|34|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|437|42|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|473|42|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|478|41|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|518|35|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\ai_assistant\\presentation\\chat_screen.dart|571|46|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\email_verification_screen.dart|200|54|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\forgot_password_screen.dart|313|37|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\forgot_password_screen.dart|348|72|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\forgot_password_screen.dart|404|37|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\forgot_password_screen.dart|526|37|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\forgot_password_screen.dart|561|72|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\forgot_password_screen.dart|600|72|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\login_screen.dart|240|47|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\login_screen.dart|413|73|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\login_screen.dart|415|61|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|67|13|14|'statusBarColor' is deprecated and shouldn't be used. This property is deprecated and no longer in use. Please use 'statusBarLight' instead.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|181|40|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|366|65|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|399|75|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|424|50|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|451|63|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|453|61|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|478|44|2|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|491|58|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|528|72|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|546|96|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|566|54|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|619|58|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|629|56|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|643|55|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|653|55|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|675|56|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|686|126|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|750|42|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|768|66|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|802|45|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|804|43|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_screen.dart|974|54|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_settings_screen.dart|267|22|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_settings_screen.dart|269|41|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_settings_screen.dart|284|33|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_settings_screen.dart|296|46|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\profile_settings_screen.dart|339|33|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\auth\\presentation\\sign_up_screen.dart|131|56|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|DANGLING_LIBRARY_DOC_COMMENTS|C:\\peti_uygulama\\lib\\src\\features\\calendar\\domain\\calendar_data.dart|1|1|71|Dangling library doc comment.
+INFO|HINT|UNNECESSARY_IMPORT|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\calendar_screen.dart|1|8|9|The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart'.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\calendar_screen.dart|65|49|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\calendar_screen.dart|144|49|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\calendar_screen.dart|180|64|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\calendar_screen.dart|190|64|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\calendar_screen.dart|210|60|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\calendar_screen.dart|220|62|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\calendar_screen.dart|304|48|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\calendar_screen.dart|407|41|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\calendar_screen.dart|425|41|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\calendar_screen.dart|443|35|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\special_day_sheet.dart|49|50|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\special_day_sheet.dart|129|48|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\week_detail_sheet.dart|49|50|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\week_detail_sheet.dart|68|46|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\calendar\\presentation\\week_detail_sheet.dart|129|48|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\community_dashboard.dart|58|24|2|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\community_dashboard.dart|73|67|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\community_feed_screen.dart|378|26|2|Unnecessary use of multiple underscores.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\community_feed_screen.dart|449|49|2|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\create_post_screen.dart|96|11|14|'statusBarColor' is deprecated and shouldn't be used. This property is deprecated and no longer in use. Please use 'statusBarLight' instead.
+INFO|LINT|USE_BUILD_CONTEXT_SYNCHRONOUSLY|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\create_post_screen.dart|287|51|7|Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check.
+INFO|LINT|USE_BUILD_CONTEXT_SYNCHRONOUSLY|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\create_post_screen.dart|296|29|7|Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check.
+INFO|LINT|USE_BUILD_CONTEXT_SYNCHRONOUSLY|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\create_post_screen.dart|300|50|7|Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check.
+INFO|LINT|UNNECESSARY_BRACE_IN_STRING_INTERPS|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\create_post_screen.dart|392|54|11|Unnecessary braces in a string interpolation.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\create_post_screen.dart|432|49|2|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|96|42|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|165|41|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|214|39|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|394|56|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|395|59|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|USE_BUILD_CONTEXT_SYNCHRONOUSLY|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|429|46|7|Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check.
+INFO|LINT|USE_BUILD_CONTEXT_SYNCHRONOUSLY|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|574|50|7|Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|602|42|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|607|33|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|USE_BUILD_CONTEXT_SYNCHRONOUSLY|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|740|39|7|Don't use 'BuildContext's across async gaps.
+INFO|LINT|USE_BUILD_CONTEXT_SYNCHRONOUSLY|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|743|48|7|Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check.
+INFO|LINT|USE_BUILD_CONTEXT_SYNCHRONOUSLY|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\post_detail_screen.dart|748|59|7|Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\user_profile_screen.dart|260|61|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\user_profile_screen.dart|329|47|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\user_profile_screen.dart|329|75|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\user_profile_screen.dart|387|46|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\user_profile_screen.dart|412|51|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\user_profile_screen.dart|487|48|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\user_profile_screen.dart|537|87|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\widgets\\comment_tree_widget.dart|139|54|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\widgets\\comment_tree_widget.dart|203|53|2|Unnecessary use of multiple underscores.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\widgets\\comment_tree_widget.dart|203|57|3|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\widgets\\report_dialog.dart|180|45|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\widgets\\report_dialog.dart|181|54|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\widgets\\report_dialog.dart|249|54|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\widgets\\report_dialog.dart|283|44|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\widgets\\report_dialog.dart|297|62|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\widgets\\report_dialog.dart|298|61|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\community\\presentation\\widgets\\report_dialog.dart|300|50|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\add_health_event_screen.dart|165|41|2|Unnecessary use of multiple underscores.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\add_health_event_screen.dart|192|63|2|Unnecessary use of multiple underscores.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\add_health_event_screen.dart|192|67|3|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\add_health_event_screen.dart|529|19|11|'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|74|30|2|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|191|35|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|254|70|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|278|50|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|293|57|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|302|61|2|Unnecessary use of multiple underscores.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|302|65|3|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|379|35|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|420|39|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|432|43|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|451|33|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|865|33|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|948|35|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|1015|26|2|Unnecessary use of multiple underscores.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|1043|28|2|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|1082|37|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|1147|18|2|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_dashboard_screen.dart|1456|32|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_event_detail_screen.dart|400|41|2|Unnecessary use of multiple underscores.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\health_tracker\\presentation\\health_event_detail_screen.dart|400|45|3|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\home\\presentation\\dashboard_screen.dart|133|53|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\home\\presentation\\dashboard_screen.dart|168|47|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\home\\presentation\\dashboard_screen.dart|216|49|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\home\\presentation\\dashboard_screen.dart|231|53|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\home\\presentation\\dashboard_screen.dart|242|59|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\home\\presentation\\dashboard_screen.dart|269|61|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\home\\presentation\\dashboard_screen.dart|456|33|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\home\\presentation\\dashboard_screen.dart|503|45|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\home\\presentation\\dashboard_screen.dart|633|35|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|46|9|9|'timeLimit' is deprecated and shouldn't be used. use settings parameter with AndroidSettings, AppleSettings, WebSettings, or LocationSettings.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|49|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|58|9|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|84|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|85|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|86|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|87|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|88|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|104|9|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|106|9|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|109|12|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|110|12|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|116|11|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|119|9|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|139|11|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|143|9|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|155|9|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|160|11|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|161|11|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|166|9|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|168|9|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|172|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\data\\pet_hotel_repository.dart|178|8|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|45|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|76|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|82|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|92|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|93|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|94|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|99|5|5|Don't invoke 'print' in production code.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|191|58|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|217|65|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|285|59|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|298|60|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|309|65|2|Unnecessary use of multiple underscores.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|309|69|3|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|373|78|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|374|76|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_hotel\\presentation\\pet_hotel_map_screen.dart|432|49|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_store\\presentation\\cart_screen.dart|47|44|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_store\\presentation\\product_list_screen.dart|42|58|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_store\\presentation\\product_list_screen.dart|74|52|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_store\\presentation\\product_list_screen.dart|110|133|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_store\\presentation\\product_list_screen.dart|112|133|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_store\\presentation\\product_list_screen.dart|133|52|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|PREFER_FINAL_FIELDS|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\data\\pet_taxi_repository.dart|5|21|823|The private field _mockBookings could be 'final'.
+INFO|LINT|UNNECESSARY_THIS|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\domain\\taxi_booking.dart|30|11|4|Unnecessary 'this.' qualifier.
+INFO|LINT|UNNECESSARY_THIS|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\domain\\taxi_booking.dart|31|19|4|Unnecessary 'this.' qualifier.
+INFO|LINT|UNNECESSARY_THIS|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\domain\\taxi_booking.dart|32|20|4|Unnecessary 'this.' qualifier.
+INFO|LINT|UNNECESSARY_THIS|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\domain\\taxi_booking.dart|33|21|4|Unnecessary 'this.' qualifier.
+INFO|LINT|UNNECESSARY_THIS|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\domain\\taxi_booking.dart|34|21|4|Unnecessary 'this.' qualifier.
+INFO|LINT|UNNECESSARY_THIS|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\domain\\taxi_booking.dart|35|23|4|Unnecessary 'this.' qualifier.
+INFO|LINT|UNNECESSARY_THIS|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\domain\\taxi_booking.dart|36|24|4|Unnecessary 'this.' qualifier.
+INFO|LINT|UNNECESSARY_THIS|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\domain\\taxi_booking.dart|37|19|4|Unnecessary 'this.' qualifier.
+INFO|LINT|UNNECESSARY_THIS|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\domain\\taxi_booking.dart|38|14|4|Unnecessary 'this.' qualifier.
+INFO|LINT|USE_BUILD_CONTEXT_SYNCHRONOUSLY|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\presentation\\book_taxi_screen.dart|81|44|7|Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check.
+INFO|LINT|USE_BUILD_CONTEXT_SYNCHRONOUSLY|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\presentation\\book_taxi_screen.dart|84|23|7|Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\presentation\\pet_taxi_screen.dart|42|58|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\presentation\\pet_taxi_screen.dart|74|52|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\presentation\\pet_taxi_screen.dart|110|133|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\presentation\\pet_taxi_screen.dart|112|133|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\pet_taxi\\presentation\\pet_taxi_screen.dart|133|52|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\data\\vet_repository.dart|46|9|9|'timeLimit' is deprecated and shouldn't be used. use settings parameter with AndroidSettings, AppleSettings, WebSettings, or LocationSettings.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\data\\vet_repository.dart|49|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\data\\vet_repository.dart|58|9|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\data\\vet_repository.dart|68|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\data\\vet_repository.dart|88|9|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\data\\vet_repository.dart|90|9|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\data\\vet_repository.dart|94|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\data\\vet_repository.dart|100|8|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\presentation\\vet_map_screen.dart|45|7|5|Don't invoke 'print' in production code.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\presentation\\vet_map_screen.dart|181|58|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\presentation\\vet_map_screen.dart|207|65|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\presentation\\vet_map_screen.dart|275|59|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\presentation\\vet_map_screen.dart|288|60|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\presentation\\vet_map_screen.dart|299|65|2|Unnecessary use of multiple underscores.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\presentation\\vet_map_screen.dart|299|69|3|Unnecessary use of multiple underscores.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\presentation\\vet_map_screen.dart|363|78|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\presentation\\vet_map_screen.dart|364|76|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\vet_map\\presentation\\vet_map_screen.dart|422|49|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|AVOID_TYPES_AS_PARAMETER_NAMES|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\data\\daily_task_repository.dart|130|24|3|The parameter name 'sum' matches a visible type name.
+INFO|LINT|DANGLING_LIBRARY_DOC_COMMENTS|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\domain\\cosmetic_item.dart|1|1|115|Dangling library doc comment.
+INFO|LINT|UNNECESSARY_BRACE_IN_STRING_INTERPS|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\domain\\cosmetic_item.dart|224|37|12|Unnecessary braces in a string interpolation.
+INFO|LINT|DANGLING_LIBRARY_DOC_COMMENTS|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\domain\\daily_task.dart|1|1|58|Dangling library doc comment.
+INFO|LINT|DANGLING_LIBRARY_DOC_COMMENTS|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\domain\\pet_interaction.dart|1|1|40|Dangling library doc comment.
+INFO|LINT|DANGLING_LIBRARY_DOC_COMMENTS|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\domain\\user_wallet.dart|1|1|53|Dangling library doc comment.
+INFO|LINT|PREFER_FINAL_FIELDS|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\cosmetics_shop_screen.dart|20|16|38|The private field _selectedCurrency could be 'final'.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\interactive_pet_screen.dart|259|21|11|'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\interactive_pet_screen.dart|272|48|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|PREFER_INTERPOLATION_TO_COMPOSE_STRINGS|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\interactive_pet_screen.dart|375|21|25|Use interpolation to compose strings and values.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\interactive_pet_screen.dart|387|69|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|PREFER_INTERPOLATION_TO_COMPOSE_STRINGS|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\interactive_pet_screen.dart|421|21|25|Use interpolation to compose strings and values.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\interactive_pet_screen.dart|504|32|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\interactive_pet_screen.dart|517|59|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\interactive_pet_screen.dart|521|47|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\pet_details_screen.dart|503|19|5|'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\pet_game_screen.dart|101|25|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\virtual_pet_screen.dart|172|29|2|Unnecessary use of multiple underscores.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\virtual_pet_screen.dart|172|33|3|Unnecessary use of multiple underscores.
+INFO|LINT|UNNECESSARY_UNDERSCORES|C:\\peti_uygulama\\lib\\src\\features\\virtual_pet\\presentation\\widgets\\daily_tasks_panel.dart|321|22|2|Unnecessary use of multiple underscores.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|20|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|21|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|40|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|59|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|60|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|78|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|79|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|80|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|81|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|82|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|83|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|84|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|85|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|86|5|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\shared\\services\\notification_service.dart|107|5|5|Don't invoke 'print' in production code.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\shared\\theme\\app_theme.dart|20|9|10|'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\shared\\theme\\app_theme.dart|25|9|12|'onBackground' is deprecated and shouldn't be used. Use onSurface instead. This feature was deprecated after v3.18.0-0.1.pre.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\shared\\theme\\app_theme.dart|49|43|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\shared\\theme\\app_theme.dart|214|9|10|'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\shared\\theme\\app_theme.dart|219|9|12|'onBackground' is deprecated and shouldn't be used. Use onSurface instead. This feature was deprecated after v3.18.0-0.1.pre.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\shared\\theme\\app_theme.dart|243|35|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\shared\\widgets\\animated_module_card.dart|70|41|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\shared\\widgets\\animated_module_card.dart|85|45|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\shared\\widgets\\glass_app_bar.dart|33|48|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\shared\\widgets\\gradient_card.dart|63|37|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|HINT|DEPRECATED_MEMBER_USE|C:\\peti_uygulama\\lib\\src\\shared\\widgets\\modern_button.dart|51|44|11|'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\utils\\file_logger.dart|39|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\utils\\file_logger.dart|41|7|5|Don't invoke 'print' in production code.
+INFO|LINT|AVOID_PRINT|C:\\peti_uygulama\\lib\\src\\utils\\file_logger.dart|57|7|5|Don't invoke 'print' in production code.

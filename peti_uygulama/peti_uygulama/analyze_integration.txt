@@ -1,0 +1,25 @@
+﻿Analyzing 2 items...                                            
+
+warning - Unused import: '../features/virtual_pet/presentation/virtual_pet_dashboard.dart' - lib\src\routing\app_router.dart:23:8 - unused_import
+
+flutter : 1 issue foun
+d. (ran in 6.1s)
+At line:1 char:1
++ flutter analyze lib\
+src\features\virtual_p
+et\presentation\virtua
+l_pet ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (1 issue fo   
+ und. (ran in 6.1s    
+):String) [], Rem    o
+teException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 

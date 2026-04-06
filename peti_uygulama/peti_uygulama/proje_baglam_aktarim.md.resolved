@@ -1,0 +1,177 @@
+# Proje Bağlam Aktarım Şablonu
+
+**Proje Adı:** Peti Uygulama
+
+**Projenin Amacı:** Evcil hayvan sahipleri için kapsamlı bir mobil uygulama. Kullanıcılar pet profillerini yönetebilir, veteriner/pet otel haritasından faydalanabilir, topluluk forumunda paylaşım yapabilir, AI destekli sohbet ile danışmanlık alabilir, sanal pet oyunu oynayabilir, sağlık takibi yapabilir ve pet taksi hizmeti talep edebilir.
+
+---
+
+## Teknoloji Yığını (Tech Stack)
+
+- **Dil/Framework:** Dart / Flutter (SDK ^3.10.7)
+- **Veritabanı:** Firebase (Firestore, Firebase Auth, Firebase Storage)
+- **Backend:** Firebase Cloud Functions (Node.js) — email doğrulama, görsel içerik denetimi (Google Cloud Vision API), şifre sıfırlama, admin işlemleri
+- **Önemli Kütüphaneler:**
+  - `flutter_riverpod` (^3.2.0) — State management
+  - `go_router` (^17.0.1) — Deklaratif navigasyon/routing
+  - `firebase_core`, `firebase_auth`, `cloud_firestore`, `firebase_storage`, `cloud_functions` — Firebase entegrasyonu
+  - `google_maps_flutter` + `geolocator` — Harita ve konum
+  - `google_generative_ai` (^0.4.7) — Gemini AI destekli sohbet
+  - `fl_chart` — Grafikler (sağlık takibi vs.)
+  - `table_calendar` — Takvim widget'ı
+  - `image_picker` + `image_cropper` — Görsel seçme/kırpma
+  - `flutter_animate` — Animasyonlar
+  - `just_audio` — Ses dosyaları
+  - `google_fonts` — Tipografi
+  - `hive` / `hive_flutter` — Lokal veri depolama
+  - `shared_preferences` — Uygulama tercihleri
+  - `google_sign_in` — Google ile giriş
+
+---
+
+## Mimari ve Dosya Yapısı
+
+**Mimari Desen:** Feature-first mimari + Data/Domain/Presentation katmanlı yapı. State management için **Riverpod** kullanılıyor.
+
+### Klasör Yapısı (`lib/src/`)
+
+```
+lib/
+├── main.dart                    # Uygulama giriş noktası (Firebase init, NotificationService init)
+├── firebase_options.dart        # Firebase yapılandırma
+└── src/
+    ├── app.dart                 # PetiApp (MaterialApp.router, tema, GoRouter)
+    ├── routing/
+    │   └── app_router.dart      # Tüm rotalar (GoRouter), auth redirect mantığı
+    ├── core/
+    │   └── config/              # Uygulama yapılandırma dosyaları
+    ├── shared/
+    │   ├── theme/
+    │   │   ├── app_theme.dart         # Light & Dark tema tanımları
+    │   │   ├── app_colors.dart        # Renk sabitleri
+    │   │   ├── app_text_styles.dart   # Metin stilleri
+    │   │   └── theme_mode_provider.dart # Tema modu Riverpod provider
+    │   ├── services/
+    │   │   └── notification_service.dart # Bildirim servisi
+    │   └── widgets/             # Paylaşılan widget'lar
+    ├── features/
+    │   ├── auth/                # Kimlik doğrulama
+    │   │   ├── data/            # auth_repository.dart, user_repository.dart
+    │   │   ├── domain/          # Domain modelleri
+    │   │   └── presentation/    # login_screen, sign_up_screen, email_verification_screen, forgot_password_screen, profile_screen
+    │   ├── home/                # Ana ekran (DashboardScreen)
+    │   ├── community/           # Topluluk forumu (kanallar, gönderiler, yorumlar, oy sistemi)
+    │   ├── virtual_pet/         # Sanal pet (pet ekleme, detay, dashboard, pet mağazası)
+    │   ├── milo_room/           # Milo oyun odası
+    │   ├── mimik_kedi/          # Kedi mimik oyunu
+    │   ├── mimik_kopek/         # Köpek mimik oyunu
+    │   ├── ai_assistant/        # AI sohbet asistanı (Gemini AI)
+    │   ├── vet_map/             # Veteriner haritası (Google Maps)
+    │   ├── pet_hotel/           # Pet otel haritası
+    │   ├── pet_store/           # Pet mağaza (ürünler, sepet)
+    │   ├── pet_taxi/            # Pet taksi hizmeti
+    │   ├── health_tracker/      # Sağlık takibi (takvim, olaylar, grafikler)
+    │   ├── calendar/            # Takvim özellikleri
+    │   └── admin/               # Admin paneli (raporlar, kullanıcı yönetimi)
+```
+
+### Backend (`functions/`)
+
+```
+functions/
+├── index.js           # Tüm Cloud Functions (1561 satır):
+│                        - sendVerificationEmail (Firestore trigger)
+│                        - moderateImage (Storage trigger, Google Vision API)
+│                        - resetPasswordRequest / resetPasswordConfirm (Callable)
+│                        - Admin işlemleri (ban, warn, vb.)
+│                        - Bildirim sistemi
+├── .env               # SMTP ve API anahtarları
+├── setup_admin.js     # Admin kurulum scripti
+└── package.json       # Node.js bağımlılıkları (firebase-functions, nodemailer, @google-cloud/vision)
+```
+
+### Firebase Kuralları
+
+- `firestore.rules` — Kullanıcı bazlı güvenlik kuralları, admin custom claims kontrolü
+- `storage.rules` — Profil fotoğrafı ve topluluk görselleri için kurallar
+
+---
+
+## Kodlama Standartları
+
+1. **Dil:** Türkçe yorum satırları ve Türkçe UI metinleri kullanılıyor, ancak değişken/sınıf/fonksiyon isimleri İngilizce.
+2. **Sınıf isimleri** PascalCase (`DashboardScreen`, `AuthRepository`), **değişkenler** camelCase (`currentUser`, `goRouterProvider`).
+3. **State management:** Riverpod `Provider`, `StateNotifierProvider`, `FutureProvider` kullanılıyor. Her repository ve servis bir Riverpod provider olarak tanımlanıyor.
+4. **Navigasyon:** GoRouter ile deklaratif routing. Auth durumuna göre otomatik redirect (`/login`, `/verify-email`, `/complete-profile`).
+5. **Feature yapısı:** Her feature kendi `data/`, `domain/`, `presentation/` klasörlerine sahip.
+6. **Hata yönetimi:** `try-catch` blokları ile, Firebase hataları özel olarak yakalanıyor. Cloud Functions'da detaylı `console.log` ile logging.
+7. **Tema:** `AppTheme.lightTheme` ve `AppTheme.darkTheme` ile merkezi tema yönetimi. Renkler `AppColors`, metin stilleri `AppTextStyles` sınıflarında.
+8. **Widget yapısı:** `ConsumerWidget` veya `ConsumerStatefulWidget` kullanılıyor (Riverpod entegrasyonu için).
+9. **DEBUG logları:** `print('DEBUG: ...')` formatında geliştirme aşaması logları mevcut.
+
+---
+
+## Mevcut Durum ve Hedef
+
+### En son ne yapıyorduk?
+
+Son çalışmalar sırasıyla şunlardı:
+
+1. **Şifremi Unuttum (Forgot Password)** akışı implement edildi _(en son — 6 Mart 2026)_:
+   - Cloud Functions: `resetPasswordRequest` (6 haneli kod üretme + email gönderme) ve `resetPasswordConfirm` (kod doğrulama + şifre güncelleme)
+   - Flutter: `forgot_password_screen.dart` — 3 adımlı ekran (email giriş → kod doğrulama → yeni şifre belirleme)
+   - `auth_repository.dart`'a Cloud Functions çağrıları eklendi
+   - `app_router.dart`'a `/forgot-password` rotası eklendi
+
+2. **Login ekranı UI güncellemesi** _(5 Mart)_: Font ve tasarım referans HTML'e göre güncellendi.
+
+3. **Harita ekranları UI güncellemesi** _(5 Mart)_: Veteriner/Pet Otel haritalarında Google Maps API'den gelen fotoğrafların gösterilmesi.
+
+4. **Gönderi oluşturma ekranı UI güncellemesi** _(4 Mart)_: Hashtag stili etiketler, grid fotoğraf yükleme alanı, yeni AppBar tasarımı.
+
+5. **AI sohbet öneri promptları** _(4 Mart)_: Statik öneriler yerine bağlama duyarlı dinamik öneri sistemi.
+
+6. **Dashboard arka plan güncellemesi** _(3 Mart)_: `arkaplan.jpg` ile ana ekran arka planı.
+
+7. **Milo Room ve Sanal Pet UI** _(27 Şubat — 2 Mart)_: Milo oyun odası tasarımı, karakter spriteları, aksiyonlar.
+
+### Şu anki görev ne?
+
+Son tamamlanan görev **Şifremi Unuttum** akışının implementasyonuydu. Bir sonraki adım için kullanıcıdan talep bekleniyor.
+
+---
+
+## Önemli Notlar (Yeni Modele)
+
+> [!IMPORTANT]
+> - Proje kökü: `c:\peti_uygulama`
+> - Flutter projesinde `main.dart` başlangıçta `FirebaseAuth.instance.signOut()` çağrılıyor (geliştirme aşaması için). Production'da bu kaldırılmalı.
+> - `google_mobile_ads` ve `in_app_purchase` geçici olarak devre dışı bırakılmış durumda (pubspec.yaml'da yorum satırı).
+> - Cloud Functions `europe-west1` bölgesinde çalışıyor.
+> - Görsel denetimi için Google Cloud Vision API kullanılıyor (profil fotoğrafları ve topluluk görselleri).
+> - Admin sistemi Custom Claims tabanlı (`isAdmin` token claim).
+> - Email gönderimi SMTP üzerinden (Nodemailer).
+
+---
+
+## Mevcut Rotalar (app_router.dart)
+
+| Rota | Ekran |
+|------|-------|
+| `/` | DashboardScreen |
+| `/login` | LoginScreen |
+| `/signup` | SignUpScreen |
+| `/verify-email` | EmailVerificationScreen |
+| `/forgot-password` | ForgotPasswordScreen |
+| `/complete-profile` | CompleteProfileScreen |
+| `/vet-map` | VetMapScreen |
+| `/pet-hotel` | PetHotelScreen |
+| `/pet-store` | PetStoreScreen (+ `/product/:id`) |
+| `/cart` | CartScreen |
+| `/community` | CommunityFeedScreen (+ `/create`, `/post/:channelId/:postId`, `/user/:userId`) |
+| `/pet-taxi` | PetTaxiScreen (+ `/book`, `/status`) |
+| `/health-tracker` | HealthTrackerScreen (+ `/add`, `/event/:eventId`) |
+| `/virtual-pet` | VirtualPetScreen (+ `/add`, `/dashboard/:petId`, `/milo-room`, `/ai-chat`, `/mimik-kedi`, `/mimik-kopek`) |
+| `/pet-oyun` | MiloRoomScreen |
+| `/profile` | ProfileScreen |
+| `/admin` | AdminDashboard (+ `/reports`, `/users`) |

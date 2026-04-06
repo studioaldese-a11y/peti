@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "267930834110",
+    "project_id": "root-rampart-481515-u3",
+    "storage_bucket": "root-rampart-481515-u3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:267930834110:android:f7cd0604377b2aaad97aef",
+        "android_client_info": {
+          "package_name": "com.peti.peti_uygulama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfjlpkautQIl4kdYRvg1M7sl-iQu8xX8Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,207 @@
+﻿Analyzing peti_uygulama...                                      
+
+warning - Unused import: 'package:timezone/timezone.dart' - lib\main.dart:9:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\main.dart:14:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:17:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:22:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:27:5 - avoid_print
+   info - Dangling library doc comment - lib\src\core\config\ad_config.dart:1:1 - dangling_library_doc_comments
+warning - The value of the field '_testRewardedAdUnitIOS' isn't used - lib\src\core\config\ad_config.dart:7:23 - unused_field
+warning - The value of the field '_prodRewardedAdUnitIOS' isn't used - lib\src\core\config\ad_config.dart:13:23 - unused_field
+   info - Dangling library doc comment - lib\src\core\config\iap_config.dart:1:1 - dangling_library_doc_comments
+warning - Unused import: '../domain/chat_message.dart' - lib\src\features\ai_assistant\data\ai_repository.dart:3:8 - unused_import
+warning - The method doesn't override an inherited method - lib\src\features\auth\data\user_repository.dart:26:16 - override_on_non_overriding_member
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\auth\presentation\email_verification_screen.dart:198:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\auth\presentation\login_screen.dart:117:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\auth\presentation\profile_screen.dart:156:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\auth\presentation\profile_screen.dart:395:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\auth\presentation\profile_screen.dart:397:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\auth\presentation\profile_screen.dart:412:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\auth\presentation\profile_screen.dart:424:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\auth\presentation\profile_screen.dart:461:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\auth\presentation\sign_up_screen.dart:129:56 - deprecated_member_use
+warning - Unused import: '../../auth/data/auth_repository.dart' - lib\src\features\community\data\firebase_community_repository.dart:3:8 - unused_import
+   info - Unnecessary use of multiple underscores - lib\src\features\community\presentation\community_dashboard.dart:58:24 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\community\presentation\community_dashboard.dart:73:67 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\src\features\community\presentation\create_post_screen.dart:65:47 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\src\features\community\presentation\create_post_screen.dart:68:25 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\src\features\community\presentation\create_post_screen.dart:72:46 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\src\features\community\presentation\post_detail_screen.dart:92:52 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\src\features\community\presentation\post_detail_screen.dart:115:52 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\src\features\community\presentation\post_detail_screen.dart:166:58 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\community\presentation\post_detail_screen.dart:190:57 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\src\features\community\presentation\post_detail_screen.dart:231:37 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\src\features\community\presentation\post_detail_screen.dart:233:57 - use_build_context_synchronously
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\src\features\health_tracker\presentation\add_health_event_screen.dart:43:15 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\src\features\health_tracker\presentation\add_health_event_screen.dart:134:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\health_tracker\presentation\add_health_event_screen.dart:135:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\health_tracker\presentation\add_health_event_screen.dart:136:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\health_tracker\presentation\add_health_event_screen.dart:137:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\health_tracker\presentation\add_health_event_screen.dart:138:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\health_tracker\presentation\add_health_event_screen.dart:139:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\health_tracker\presentation\add_health_event_screen.dart:163:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\health_tracker\presentation\add_health_event_screen.dart:170:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\health_tracker\presentation\health_dashboard_screen.dart:104:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\health_tracker\presentation\health_dashboard_screen.dart:222:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\health_tracker\presentation\health_dashboard_screen.dart:224:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\health_tracker\presentation\health_dashboard_screen.dart:232:34 - deprecated_member_use
+warning - Unused import: '../../auth/data/auth_repository.dart' - lib\src\features\home\presentation\dashboard_screen.dart:5:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:76:70 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:234:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:250:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:262:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:278:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:302:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:348:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:397:31 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:400:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:405:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:428:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\home\presentation\dashboard_screen.dart:467:55 - deprecated_member_use
+   info - Dangling library doc comment - lib\src\features\mimik_kedi\domain\cat_emotion.dart:1:1 - dangling_library_doc_comments
+warning - The value of the local variable 'zPaint' isn't used - lib\src\features\mimik_kedi\presentation\cat_painter.dart:453:11 - unused_local_variable
+warning - Unused import: 'package:flutter/foundation.dart' - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:8:8 - unused_import
+   info - 'timeLimit' is deprecated and shouldn't be used. use settings parameter with AndroidSettings, AppleSettings, WebSettings, or LocationSettings - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:46:9 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:49:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:58:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:84:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:85:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:86:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:87:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:88:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:104:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:106:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:109:12 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:110:12 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:116:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:119:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:139:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:143:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:155:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:160:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:161:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:166:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:168:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:172:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\data\pet_hotel_repository.dart:178:8 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\presentation\pet_hotel_map_screen.dart:45:7 - avoid_print
+warning - The declaration '_filterHotelsByDistance' isn't referenced - lib\src\features\pet_hotel\presentation\pet_hotel_map_screen.dart:73:18 - unused_element
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\presentation\pet_hotel_map_screen.dart:76:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\presentation\pet_hotel_map_screen.dart:82:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\presentation\pet_hotel_map_screen.dart:92:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\presentation\pet_hotel_map_screen.dart:93:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\presentation\pet_hotel_map_screen.dart:94:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\presentation\pet_hotel_map_screen.dart:99:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\presentation\pet_hotel_map_screen.dart:153:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\presentation\pet_hotel_map_screen.dart:154:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\pet_hotel\presentation\pet_hotel_map_screen.dart:182:11 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\pet_store\presentation\cart_screen.dart:47:44 - deprecated_member_use
+warning - Unused import: '../domain/product.dart' - lib\src\features\pet_store\presentation\product_detail_screen.dart:5:8 - unused_import
+   info - The private field _mockBookings could be 'final' - lib\src\features\pet_taxi\data\pet_taxi_repository.dart:5:21 - prefer_final_fields
+   info - Unnecessary 'this.' qualifier - lib\src\features\pet_taxi\domain\taxi_booking.dart:30:11 - unnecessary_this
+   info - Unnecessary 'this.' qualifier - lib\src\features\pet_taxi\domain\taxi_booking.dart:31:19 - unnecessary_this
+   info - Unnecessary 'this.' qualifier - lib\src\features\pet_taxi\domain\taxi_booking.dart:32:20 - unnecessary_this
+   info - Unnecessary 'this.' qualifier - lib\src\features\pet_taxi\domain\taxi_booking.dart:33:21 - unnecessary_this
+   info - Unnecessary 'this.' qualifier - lib\src\features\pet_taxi\domain\taxi_booking.dart:34:21 - unnecessary_this
+   info - Unnecessary 'this.' qualifier - lib\src\features\pet_taxi\domain\taxi_booking.dart:35:23 - unnecessary_this
+   info - Unnecessary 'this.' qualifier - lib\src\features\pet_taxi\domain\taxi_booking.dart:36:24 - unnecessary_this
+   info - Unnecessary 'this.' qualifier - lib\src\features\pet_taxi\domain\taxi_booking.dart:37:19 - unnecessary_this
+   info - Unnecessary 'this.' qualifier - lib\src\features\pet_taxi\domain\taxi_booking.dart:38:14 - unnecessary_this
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\src\features\pet_taxi\presentation\book_taxi_screen.dart:81:44 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\src\features\pet_taxi\presentation\book_taxi_screen.dart:84:23 - use_build_context_synchronously
+   info - 'timeLimit' is deprecated and shouldn't be used. use settings parameter with AndroidSettings, AppleSettings, WebSettings, or LocationSettings - lib\src\features\vet_map\data\vet_repository.dart:46:9 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\src\features\vet_map\data\vet_repository.dart:49:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\vet_map\data\vet_repository.dart:58:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\vet_map\data\vet_repository.dart:68:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\vet_map\data\vet_repository.dart:88:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\vet_map\data\vet_repository.dart:90:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\vet_map\data\vet_repository.dart:94:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\vet_map\data\vet_repository.dart:100:8 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\features\vet_map\presentation\vet_map_screen.dart:45:7 - avoid_print
+   info - The parameter name 'sum' matches a visible type name - lib\src\features\virtual_pet\data\daily_task_repository.dart:130:24 - avoid_types_as_parameter_names
+warning - Unused import: 'package:firebase_auth/firebase_auth.dart' - lib\src\features\virtual_pet\data\pet_repository.dart:2:8 - unused_import
+   info - Dangling library doc comment - lib\src\features\virtual_pet\domain\cosmetic_item.dart:1:1 - dangling_library_doc_comments
+   info - Unnecessary braces in a string interpolation - lib\src\features\virtual_pet\domain\cosmetic_item.dart:224:37 - unnecessary_brace_in_string_interps
+   info - Dangling library doc comment - lib\src\features\virtual_pet\domain\daily_task.dart:1:1 - dangling_library_doc_comments
+   info - Dangling library doc comment - lib\src\features\virtual_pet\domain\pet_interaction.dart:1:1 - dangling_library_doc_comments
+   info - Dangling library doc comment - lib\src\features\virtual_pet\domain\user_wallet.dart:1:1 - dangling_library_doc_comments
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\src\features\virtual_pet\presentation\add_pet_screen.dart:239:15 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\src\features\virtual_pet\presentation\add_pet_screen.dart:282:15 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\src\features\virtual_pet\presentation\add_pet_screen.dart:322:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\src\features\virtual_pet\presentation\add_pet_screen.dart:362:15 - deprecated_member_use
+   info - The private field _selectedCurrency could be 'final' - lib\src\features\virtual_pet\presentation\cosmetics_shop_screen.dart:20:16 - prefer_final_fields
+warning - The value of the field '_selectedCurrency' isn't used - lib\src\features\virtual_pet\presentation\cosmetics_shop_screen.dart:20:16 - unused_field
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\src\features\virtual_pet\presentation\interactive_pet_screen.dart:259:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\virtual_pet\presentation\interactive_pet_screen.dart:272:48 - deprecated_member_use
+   info - Use interpolation to compose strings and values - lib\src\features\virtual_pet\presentation\interactive_pet_screen.dart:375:21 - prefer_interpolation_to_compose_strings
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\virtual_pet\presentation\interactive_pet_screen.dart:387:69 - deprecated_member_use
+   info - Use interpolation to compose strings and values - lib\src\features\virtual_pet\presentation\interactive_pet_screen.dart:421:21 - prefer_interpolation_to_compose_strings
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\virtual_pet\presentation\interactive_pet_screen.dart:504:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\virtual_pet\presentation\interactive_pet_screen.dart:517:59 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\virtual_pet\presentation\interactive_pet_screen.dart:521:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\features\virtual_pet\presentation\pet_game_screen.dart:101:25 - deprecated_member_use
+warning - Unused import: 'package:go_router/go_router.dart' - lib\src\features\virtual_pet\presentation\virtual_pet_dashboard.dart:3:8 - unused_import
+warning - Unused import: 'package:intl/intl.dart' - lib\src\features\virtual_pet\presentation\virtual_pet_dashboard.dart:4:8 - unused_import
+warning - Unused import: '../domain/pet.dart' - lib\src\features\virtual_pet\presentation\virtual_pet_screen.dart:5:8 - unused_import
+  error - Target of URI doesn't exist: '../domain/daily_task.dart' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:4:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../domain/user_wallet.dart' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:5:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../data/daily_task_repository.dart' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:6:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../data/wallet_repository.dart' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:7:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../auth/data/auth_repository.dart' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:8:8 - uri_does_not_exist
+  error - Undefined name 'authStateChangesProvider' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:16:28 - undefined_identifier
+  error - Undefined name 'dailyTasksProvider' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:21:34 - undefined_identifier
+  error - Undefined class 'DailyTask' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:102:9 - undefined_class
+  error - Undefined class 'DailyTask' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:238:66 - undefined_class
+  error - Undefined name 'authStateChangesProvider' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:240:29 - undefined_identifier
+  error - Undefined name 'dailyTaskRepositoryProvider' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:244:33 - undefined_identifier
+  error - Undefined name 'walletRepositoryProvider' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:248:35 - undefined_identifier
+  error - Undefined name 'TransactionSource' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:252:17 - undefined_identifier
+  error - Undefined name 'unclaimedRewardsCountProvider' - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:280:38 - undefined_identifier
+   info - Unnecessary use of multiple underscores - lib\src\features\virtual_pet\presentation\widgets\daily_tasks_panel.dart:321:22 - unnecessary_underscores
+warning - Unused import: '../features/virtual_pet/presentation/virtual_pet_dashboard.dart' - lib\src\routing\app_router.dart:23:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:20:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:21:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:40:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:59:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:60:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:78:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:79:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:80:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:81:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:82:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:83:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:84:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:85:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:86:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\shared\services\notification_service.dart:107:5 - avoid_print
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\src\shared\theme\app_theme.dart:20:9 - deprecated_member_use
+   info - 'onBackground' is deprecated and shouldn't be used. Use onSurface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\src\shared\theme\app_theme.dart:25:9 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\shared\theme\app_theme.dart:49:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\shared\widgets\animated_module_card.dart:70:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\shared\widgets\animated_module_card.dart:85:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\shared\widgets\glass_app_bar.dart:33:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\shared\widgets\gradient_card.dart:63:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\shared\widgets\modern_button.dart:51:44 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\src\utils\file_logger.dart:39:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\utils\file_logger.dart:41:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\src\utils\file_logger.dart:57:7 - avoid_print
+
+flutter : 185 issues f
+ound. (ran in 5.7s)
+At line:1 char:1
++ flutter analyze --no
+-fatal-infos 2>&1 | Ou
+t-File -FilePath analy
+ze_mi ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (185 issues   
+  found. (ran in 5    
+.7s):String) [],     R
+emoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 

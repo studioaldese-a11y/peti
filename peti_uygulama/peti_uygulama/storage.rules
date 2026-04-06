@@ -1,0 +1,70 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Community görselleri — pending klasörü (post görselleri)
+    match /community/pending/{channelId}/{postId}/{fileName} {
+      // Giriş yapmış kullanıcılar yükleyebilir
+      allow create: if request.auth != null
+                    && request.resource.size < 5 * 1024 * 1024  // Max 5 MB
+                    && request.resource.contentType.matches('image/.*');
+      // Sadece okuma (Cloud Function taşıdıktan sonra erişim yok)
+      allow read: if request.auth != null;
+      // Silme: Cloud Function veya dosya sahibi
+      allow delete: if request.auth != null;
+    }
+
+    // Community görselleri — pending klasörü (yorum görselleri)
+    match /community/pending/{channelId}/{postId}/comments/{commentId}/{fileName} {
+      allow create: if request.auth != null
+                    && request.resource.size < 5 * 1024 * 1024  // Max 5 MB
+                    && request.resource.contentType.matches('image/.*');
+      allow read: if request.auth != null;
+      allow delete: if request.auth != null;
+    }
+
+    // Community görselleri — approved klasörü (denetimden geçmiş, post)
+    match /community/approved/{channelId}/{postId}/{fileName} {
+      // Herkes okuyabilir (görseller herkese açık)
+      allow read: if request.auth != null;
+      // Yazma sadece Cloud Function (admin SDK) üzerinden — client yazamaz
+      allow write: if false;
+    }
+
+    // Community görselleri — approved klasörü (denetimden geçmiş, yorum)
+    match /community/approved/{channelId}/{postId}/comments/{commentId}/{fileName} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // Profil fotoğrafları — pending (denetim bekleyen)
+    match /profile_pictures/pending/{uid}/{fileName} {
+      allow create, update: if request.auth != null
+                    && request.auth.uid == uid
+                    && request.resource.size < 5 * 1024 * 1024
+                    && request.resource.contentType.matches('image/.*');
+      allow read: if request.auth != null;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Profil fotoğrafları — onaylanmış (Cloud Function tarafından yazılır)
+    match /profile_pictures/{uid}/{fileName} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // Evcil hayvan profil fotoğrafları
+    match /pet_profiles/{uid}/{fileName} {
+      allow create, update: if request.auth != null
+                    && request.auth.uid == uid
+                    && request.resource.size < 5 * 1024 * 1024
+                    && request.resource.contentType.matches('image/.*');
+      allow read: if request.auth != null;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Diğer tüm yollar için varsayılan kural
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
